@@ -31,7 +31,7 @@
 6、作者保留对本许可的最终解释权
 
 
-The simulation software -- ---- positioning
+* The simulation software (where to go?)
 
 1, in order to provide a good learning and experimental platform for researchers in the field of transportation, it can produce a certain academic value.
 For those who have the ability to have the energy and ambition to explore traffic simulation, hope is a help, after all, I have explored these paths. Remove a certain base of professionals, to develop a preliminary obstacle to their own simulation software, to provide a once practiced ideas and ideas.
@@ -45,15 +45,20 @@ After all, there is a basic platform. In a few months, you can improve or practi
 Academic researchers can improve their software and deepen their understanding of traffic simulation according to their needs.
 
 
-*Software and source license licensing:*
+* ** **Software and source license licensing:**
 
 The use of this software and the source code must unconditionally comply with the following authorization:
 
 The use of this software and the source code must unconditionally comply with the following authorization:
 
 1. Any organization or individual can use this software unrestricted for learning and academic research without paying any cost.
+
 2, any organization or individual can use and modify the source code of the software without restriction, for learning and academic research, but the modified source code must be unconditionally disclosed.
+
 3, without the consent of the author, no organization or individual shall use the software and source code for any form of commercial application, nor for application and acceptance or achievement display of scientific research projects.
+
 4, the author reserves the right to make use of the software and source code for the benefit of the law.
+
 5. The author reserves the right to modify this license and does not assume any notice obligation.
+
 6, the author reserves the right to final interpretation of this license.
