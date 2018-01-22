@@ -1,0 +1,59 @@
+本文开发一个的简单的交通仿真系统。
+
+[[http://static.oschina.net/uploads/space/2015/0104/114757_58gC_214547.png]]
+
+[[http://static.oschina.net/uploads/space/2015/0104/114757_58gC_214547.png]]
+
+
+-----------本仿真软件的定位----------------
+
+1、为了给交通领域的研究人员提供一个好的学习和实验平台，能产生一定的学术价值。
+     对那些有能力有精力有志向探索交通仿真的人，希望是一个帮助，毕竟这些路径我探索过。扫除有一定基础的专业人士，对自己开发仿真软件的初步障碍、提供一个曾经实践过的思路和想法。
+
+2、降低实践的门槛、发挥学术价值。
+
+      毕竟已经有了一个基础的平台。可以通过几个月的时间，在这个平台上完善或者实践自己的模型。平台允许自己建立一个模型、然后用软件跑出来看看仿真动画、分析分析仿真数据，解决模型的局限。
+
+3、解决软件的局限
+
+    学术研究人员能够根据自己的需求，对软件进行改进，加深自己对交通仿真的认识。
+
+
+软件和源代码授权许可：
+
+使用本软件和源代码需无条件遵从以下授权许可：
+
+1、任何组织和机构都可以不受限制地使用本软件用于学习和学术研究，并且不需支付任何费用。
+2、任何组织和机构都可以不受限制地使用和修改本软件的源代码用于学习和学术研究，但是修改后的源代码必须无条件公开。
+3、未经作者同意，任何组织和机构不得将该软件和源代码用于科研课题申请和验收，或进进行任何形式的商业应用。
+4、作者保留利用该软件和源代码进行法律允许的盈利行为的权利。
+5、作者保留对本许可的修改权，并且不承担任何通知义务。
+6、作者保留对本许可的最终解释权
+
+
+The simulation software -- ---- positioning
+
+1, in order to provide a good learning and experimental platform for researchers in the field of transportation, it can produce a certain academic value.
+For those who have the ability to have the energy and ambition to explore traffic simulation, hope is a help, after all, I have explored these paths. Remove a certain base of professionals, to develop a preliminary obstacle to their own simulation software, to provide a once practiced ideas and ideas.
+
+2, reduce the threshold of practice and give full play to the academic value.
+
+After all, there is a basic platform. In a few months, you can improve or practice your own model on this platform. The platform allows itself to build a model, and then run out of the software to see the simulation animation, analyze and analyze the simulation data, and solve the limitations of the model.
+
+3. To solve the limitation of software
+
+Academic researchers can improve their software and deepen their understanding of traffic simulation according to their needs.
+
+
+*Software and source license licensing:*
+
+The use of this software and the source code must unconditionally comply with the following authorization:
+
+The use of this software and the source code must unconditionally comply with the following authorization:
+
+1. Any organization or individual can use this software unrestricted for learning and academic research without paying any cost.
+2, any organization or individual can use and modify the source code of the software without restriction, for learning and academic research, but the modified source code must be unconditionally disclosed.
+3, without the consent of the author, no organization or individual shall use the software and source code for any form of commercial application, nor for application and acceptance or achievement display of scientific research projects.
+4, the author reserves the right to make use of the software and source code for the benefit of the law.
+5. The author reserves the right to modify this license and does not assume any notice obligation.
+6, the author reserves the right to final interpretation of this license.
