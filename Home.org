@@ -53,10 +53,9 @@ Academic researchers can improve their software and deepen their understanding o
 
 2, any organization or individual can use and modify the source code of the software without restriction, for learning and academic research, but the modified source code must be unconditionally disclosed.
 
-3, without the consent of the author, no organization or individual shall use the software and source code for any form of commercial application, nor for application and acceptance or achievement display of scientific research projects.
+3 without the consent of the author, no organization or individual shall use the software and source code for any form of commercial application, nor for application and acceptance or achievement display of scientific research projects.
 
-4, the author reserves the right to make use of the software and source code for the benefit of the law.
-
+4 the author reserves the right to make use of the software and source code for the benefit of the law.
 
 5. The author reserves the right to modify this license and does not assume any notice obligation.
 
